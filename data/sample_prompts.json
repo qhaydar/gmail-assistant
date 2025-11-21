@@ -1,0 +1,112 @@
+{
+    "cancellation": {
+        "friendly": {
+            "short": "Hi [Vendor Name],\n\nI hope you're doing well. Unfortunately, due to the delivery delays, we need to cancel our order. I appreciate your understanding!\n\nBest regards",
+            "medium": "Hi [Vendor Name],\n\nI hope this message finds you well. I wanted to reach out regarding our recent order. Unfortunately, due to the delivery delays we've experienced, we need to cancel this order.\n\nI appreciate your understanding and hope we can work together again in the future under better circumstances.\n\nBest regards",
+            "long": "Hi [Vendor Name],\n\nI hope you're doing well. I'm reaching out regarding our order placed on [Date]. We've been experiencing significant delays in delivery, and unfortunately, this has created some challenges for our timeline.\n\nAfter careful consideration, we've decided that we need to cancel this order. I want to emphasize that this decision is purely based on the timing constraints we're facing, and we've really appreciated working with you in the past.\n\nI hope we can collaborate again in the future when the timing works better for both of us. Thank you for your understanding.\n\nWarm regards"
+        },
+        "professional": {
+            "short": "Dear [Vendor Name],\n\nI am writing to request cancellation of our order due to delivery delays. Please confirm receipt of this cancellation request.\n\nSincerely",
+            "medium": "Dear [Vendor Name],\n\nI am writing to formally request the cancellation of our order placed on [Date]. Due to the significant delays in delivery, this order no longer meets our business requirements.\n\nWe would appreciate confirmation of this cancellation and information regarding any refund processing.\n\nSincerely",
+            "long": "Dear [Vendor Name],\n\nI am writing to formally request the cancellation of our order (Order #[Number]) placed on [Date]. We have experienced significant delays in the delivery timeline, which has unfortunately impacted our project schedule and business operations.\n\nAfter reviewing our options, we have determined that cancelling this order is the most appropriate course of action. We would appreciate your prompt confirmation of this cancellation request.\n\nAdditionally, please provide information regarding the refund process and expected timeline for processing. We would like to resolve this matter as efficiently as possible.\n\nThank you for your attention to this matter.\n\nSincerely"
+        },
+        "assertive": {
+            "short": "Dear [Vendor Name],\n\nI am cancelling our order effective immediately due to unacceptable delivery delays. Please confirm cancellation and refund by end of day.\n\nRegards",
+            "medium": "Dear [Vendor Name],\n\nI am cancelling our order effective immediately due to unacceptable delivery delays. Please process this cancellation and issue a full refund within 5 business days.\n\nI expect written confirmation of this cancellation by end of day.\n\nRegards",
+            "long": "Dear [Vendor Name],\n\nI am writing to inform you that we are cancelling our order (Order #[Number]) effective immediately. The delivery delays we have experienced are unacceptable and have caused significant disruption to our business operations.\n\nWe require the following actions to be completed promptly:\n1. Written confirmation of order cancellation within 24 hours\n2. Full refund processed within 5 business days\n3. Detailed explanation of the refund timeline\n\nThis situation has been disappointing, and we expect these matters to be handled with urgency. Please confirm receipt of this cancellation and provide the requested information immediately.\n\nRegards"
+        },
+        "concise": {
+            "short": "Hi [Vendor Name],\n\nCancelling our order due to late delivery. Please confirm.\n\nThanks",
+            "medium": "Hi [Vendor Name],\n\nI need to cancel our order due to late delivery. Please confirm cancellation and refund details.\n\nThanks",
+            "long": "Hi [Vendor Name],\n\nI'm cancelling our order (Order #[Number]) due to delivery delays. Please provide:\n- Cancellation confirmation\n- Refund amount and timeline\n- Any additional steps needed\n\nThanks"
+        }
+    },
+    "meeting": {
+        "friendly": {
+            "short": "Hi there!\n\nI'd love to chat about our upcoming project. Are you free next week?\n\nBest",
+            "medium": "Hi there!\n\nI'd love to schedule a meeting with you to discuss our upcoming project. Would you be available sometime next week? I'm flexible with timing and happy to work around your schedule.\n\nLooking forward to connecting!\n\nBest",
+            "long": "Hi there!\n\nI hope you're having a great week! I wanted to reach out because I think it would be really valuable for us to sit down and discuss our upcoming project in more detail.\n\nI'm thinking we could cover the project timeline, key deliverables, and any questions you might have. I'm pretty flexible with my schedule next week, so I'm happy to work around whatever times work best for you.\n\nLet me know what days and times you're available, and I'll send over a calendar invite. Looking forward to our conversation!\n\nBest"
+        },
+        "professional": {
+            "short": "Dear Colleague,\n\nI would like to schedule a meeting to discuss our upcoming project. Please advise your availability.\n\nBest regards",
+            "medium": "Dear Colleague,\n\nI would like to schedule a meeting to discuss our upcoming project in detail. Please let me know your availability for next week, and I will send a calendar invitation.\n\nI look forward to our discussion.\n\nBest regards",
+            "long": "Dear Colleague,\n\nI am writing to request a meeting to discuss our upcoming project and align on key objectives and deliverables. I believe a detailed discussion would be beneficial to ensure we are on the same page moving forward.\n\nThe meeting would cover project scope, timeline, resource allocation, and any concerns or questions you may have. I anticipate the discussion will take approximately one hour.\n\nPlease let me know your availability for next week, and I will send a formal calendar invitation with an agenda. I am flexible and can accommodate your schedule.\n\nI look forward to our productive discussion.\n\nBest regards"
+        },
+        "assertive": {
+            "short": "Hello,\n\nWe need to meet next week about the project. Send me your available times by Friday.\n\nRegards",
+            "medium": "Hello,\n\nWe need to meet next week to discuss the project timeline and deliverables. Please send me your available time slots by Friday.\n\nRegards",
+            "long": "Hello,\n\nWe need to schedule a meeting next week to discuss the project scope, timeline, and deliverables. This meeting is critical to ensure we stay on track.\n\nPlease send me your available time slots by end of day Friday. The meeting will take one hour, and I expect all stakeholders to attend.\n\nI will send a calendar invitation once I receive your availability.\n\nRegards"
+        },
+        "concise": {
+            "short": "Hi,\n\nLet's meet next week about the project. When works for you?\n\nThanks",
+            "medium": "Hi,\n\nLet's meet next week to discuss the project. What times work for you?\n\nThanks",
+            "long": "Hi,\n\nLet's schedule a meeting next week to discuss:\n- Project scope\n- Timeline\n- Deliverables\n\nWhat times work for you?\n\nThanks"
+        }
+    },
+    "thank_you": {
+        "friendly": {
+            "short": "Hi [Name],\n\nThank you so much for your help! I really appreciate it.\n\nBest",
+            "medium": "Hi [Name],\n\nI just wanted to send a quick note to say thank you for all your help with [project/task]. Your support made a real difference, and I'm grateful for your time and expertise.\n\nLooking forward to working together again!\n\nBest",
+            "long": "Hi [Name],\n\nI wanted to take a moment to express my sincere gratitude for all the help you provided with [project/task]. Your insights and support were invaluable, and I couldn't have done it without you.\n\nI especially appreciated [specific thing they did], which really made a difference in the outcome. It's always a pleasure working with someone as knowledgeable and helpful as you.\n\nThank you again, and I'm looking forward to our next collaboration!\n\nWarm regards"
+        },
+        "professional": {
+            "short": "Dear [Name],\n\nThank you for your assistance with [project/task]. Your support is greatly appreciated.\n\nSincerely",
+            "medium": "Dear [Name],\n\nI would like to express my appreciation for your assistance with [project/task]. Your expertise and timely support contributed significantly to the successful outcome.\n\nThank you for your professionalism and dedication.\n\nSincerely",
+            "long": "Dear [Name],\n\nI am writing to express my sincere appreciation for your valuable assistance with [project/task]. Your expertise, professionalism, and timely support were instrumental in achieving our objectives.\n\nYour contributions, particularly [specific contribution], demonstrated exceptional skill and dedication. The quality of your work has set a high standard and contributed significantly to the project's success.\n\nI look forward to future opportunities to collaborate. Thank you once again for your outstanding support.\n\nSincerely"
+        },
+        "assertive": {
+            "short": "Hi [Name],\n\nThank you for delivering on [project/task]. Your work met our requirements.\n\nRegards",
+            "medium": "Hi [Name],\n\nThank you for your work on [project/task]. You delivered what was needed, and I appreciate your professionalism.\n\nRegards",
+            "long": "Hi [Name],\n\nI want to acknowledge your work on [project/task]. You delivered the required results on time and met our expectations.\n\nYour [specific contribution] was particularly effective and demonstrated your capability. I appreciate your professional approach to this work.\n\nI look forward to future projects where we can maintain this level of performance.\n\nRegards"
+        },
+        "concise": {
+            "short": "Hi [Name],\n\nThanks for your help with [project/task]!\n\nBest",
+            "medium": "Hi [Name],\n\nThanks for your help with [project/task]. Much appreciated!\n\nBest",
+            "long": "Hi [Name],\n\nThanks for your help with [project/task]. Your [specific contribution] was especially helpful.\n\nAppreciate it!\n\nBest"
+        }
+    },
+    "follow_up": {
+        "friendly": {
+            "short": "Hi [Name],\n\nJust following up on my previous email. Let me know if you have any questions!\n\nBest",
+            "medium": "Hi [Name],\n\nI wanted to follow up on my previous email about [topic]. I know you're busy, but I'd love to hear your thoughts when you get a chance.\n\nLet me know if you need any additional information from me!\n\nBest",
+            "long": "Hi [Name],\n\nI hope you're doing well! I wanted to follow up on the email I sent last week about [topic]. I know things can get busy, so I thought I'd send a gentle reminder.\n\nIf you need any additional information or clarification on anything, please don't hesitate to let me know. I'm happy to provide whatever you need to move forward.\n\nLooking forward to hearing from you when you have a moment!\n\nBest"
+        },
+        "professional": {
+            "short": "Dear [Name],\n\nI am following up on my previous correspondence regarding [topic]. Please advise at your earliest convenience.\n\nSincerely",
+            "medium": "Dear [Name],\n\nI am writing to follow up on my previous email dated [date] regarding [topic]. I would appreciate your response at your earliest convenience.\n\nPlease let me know if you require any additional information.\n\nSincerely",
+            "long": "Dear [Name],\n\nI am writing to follow up on my email sent on [date] regarding [topic]. I understand you may have a busy schedule, but I would appreciate your response as this matter requires attention.\n\nTo facilitate your review, I have summarized the key points below:\n- [Point 1]\n- [Point 2]\n- [Point 3]\n\nPlease let me know if you require any additional information or clarification. I look forward to your response.\n\nSincerely"
+        },
+        "assertive": {
+            "short": "Hi [Name],\n\nI need a response on [topic] by [date]. Please confirm receipt.\n\nRegards",
+            "medium": "Hi [Name],\n\nI am following up on my previous email about [topic]. I need your response by [date] to proceed. Please confirm you received this.\n\nRegards",
+            "long": "Hi [Name],\n\nI am following up on my email from [date] regarding [topic]. I have not yet received a response, and I need your input to move forward.\n\nPlease provide your response by [date]. If there are any issues preventing you from responding, let me know immediately so we can address them.\n\nI expect confirmation of receipt of this email.\n\nRegards"
+        },
+        "concise": {
+            "short": "Hi [Name],\n\nFollowing up on [topic]. Any updates?\n\nThanks",
+            "medium": "Hi [Name],\n\nFollowing up on my email about [topic]. Can you provide an update?\n\nThanks",
+            "long": "Hi [Name],\n\nFollowing up on [topic] from my [date] email. Need:\n- Your feedback\n- Next steps\n- Timeline\n\nThanks"
+        }
+    },
+    "default": {
+        "friendly": {
+            "short": "Hi there,\n\nThank you for reaching out! Let me know if you have any questions.\n\nBest regards",
+            "medium": "Hi there,\n\nThank you for reaching out! I wanted to follow up on your request and provide you with the information you need.\n\nPlease let me know if you have any questions or if there's anything else I can help with.\n\nBest regards",
+            "long": "Hi there,\n\nThank you so much for reaching out! I really appreciate you taking the time to contact me about this.\n\nI wanted to make sure I address your request properly and provide you with all the information you need. If there's anything specific you'd like me to clarify or expand on, please don't hesitate to let me know.\n\nI'm here to help and looking forward to hearing back from you!\n\nBest regards"
+        },
+        "professional": {
+            "short": "Dear Recipient,\n\nThank you for your inquiry. Please let me know if you require additional information.\n\nSincerely",
+            "medium": "Dear Recipient,\n\nThank you for your inquiry. I am writing to provide you with the requested information and address your concerns.\n\nPlease do not hesitate to contact me if you require any additional clarification.\n\nSincerely",
+            "long": "Dear Recipient,\n\nThank you for your inquiry. I appreciate the opportunity to address your request and provide you with the information you need.\n\nI have reviewed your questions carefully and am prepared to assist you with any additional details or clarification you may require. Please feel free to reach out if you have any further questions or concerns.\n\nI look forward to your response and to assisting you further.\n\nSincerely"
+        },
+        "assertive": {
+            "short": "Hello,\n\nI am responding to your request. Let me know if you have questions.\n\nRegards",
+            "medium": "Hello,\n\nI am responding to your request with the information you need. Please review and let me know if you have questions.\n\nRegards",
+            "long": "Hello,\n\nI am responding to your request with the information you need. I have addressed the key points you raised and provided the necessary details.\n\nPlease review this information and confirm receipt. If you have any questions or require clarification, respond by [date].\n\nRegards"
+        },
+        "concise": {
+            "short": "Hi,\n\nHere's the information you requested.\n\nThanks",
+            "medium": "Hi,\n\nHere's the information you requested. Let me know if you need anything else.\n\nThanks",
+            "long": "Hi,\n\nHere's the information you requested:\n- [Point 1]\n- [Point 2]\n- [Point 3]\n\nLet me know if you need more details.\n\nThanks"
+        }
+    }
+}
